@@ -1,0 +1,137 @@
+.dashboard-bg{
+  background-color: #F5F5F5;
+  width: 100%;
+  height: auto;
+}
+
+.dashboard-header{
+  width: 100%;
+}
+
+.role-text{
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Inter';
+}
+
+.role-dropdown{
+  border: 1px solid #c1c2c5;
+  border-radius: 4px;
+  width: auto;
+  min-width: 120px;
+  padding: 6px 10px;
+  font-family: 'Inter';
+}
+
+.admin-button{
+  background-color: blue;
+  color: #ffffff;
+  height: 35px;
+  border-radius: 6px;
+  border: none;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.admin-button:hover{
+  background-color: darkblue;
+}
+
+
+.money-card{
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.money-card:hover{
+  transform: translateY(-5px);
+}
+.icon{
+  font-size: 40px;
+} 
+
+@media (max-width: 576px){
+  .money-card{
+    padding: 12px;
+  }
+
+  .icon{
+    font-size: 30px;
+  }
+
+  .money-card h4{
+    font-size: 18px;
+  }
+}
+.input-bg{
+  background-color: white;
+  padding: 20px;
+  width: 100%;
+  margin: 10px;
+}
+.input-style,
+.transaction-dropdown {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #555;
+  outline: none;
+  width: 100%;
+}
+
+.input-style:focus,
+.transaction-dropdown:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+.insight-card{
+  width: 100%;
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.insight-card:hover{
+  transform: translateY(-5px);
+}
+
+.insight-icon{
+  width: 60px;
+  margin-bottom: 22px;
+}
+
+.insight-heading{
+  font-size: 18px;
+  font-family: 'Inter';
+  font-weight: 600;
+}
+
+.insight-heading2{
+  font-size: 16px;
+  font-family: 'Inter';
+  font-weight: 500;
+  color: gray;
+}
+
+.insight-line{
+  margin: 10px 0;
+}
+
+@media (max-width: 576px){
+  .insight-icon{
+    width: 50px;
+  }
+
+  .insight-heading{
+    font-size: 16px;
+  }
+
+  .insight-heading2{
+    font-size: 14px;
+  }
+}
